@@ -1,0 +1,13 @@
+export { installTabs, createToast, openDialog, getPreferredTheme, setTheme, nextTheme, NIGHTWATCH_THEMES } from './core.js';
+export { HeartbeatWatchdog } from './watchdog.js';
+export { normalizeQuery, filterCommands, installCommandPalette } from './command-palette.js';
+export { filterProjects, installDataShards, PROJECT_FILTERS } from './datashards.js';
+export { loadMotionPreference, effectiveMotion, setMotionPreference, installMotionSwitch } from './motion.js';
+export {DEMO_NODES,findNode,nodeLabel,installIntelMap} from './intel-map.js';
+export {SEVERITIES,normalizeSeverity,installSeverity} from './threat.js';
+export {DEMO_FRAMES,appendBounded,formatConsoleLine,installFieldConsole} from './field-console.js';
+export {parseHex,luminance,contrastRatio,contrastVerdict,installContrastCheck} from './contrast.js';
+export {shouldOpenHelp,installKeyboardHelp} from './keyboard-help.js';
+export {TRACE_STATES,reduceTrace,renderTrace} from './recovery-trace.js';
+export {glitchFrame,installDataGlitch} from './glitch.js';
+export {toCaseFile,installCaseFile} from './case-file.js';

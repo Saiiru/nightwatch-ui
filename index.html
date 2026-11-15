@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR" data-nw-theme="cyber">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070817">
+  <meta name="description" content="NIGHTWATCH UI: design system original de componentes HTML/CSS/JS para interfaces táticas, acessíveis e expressivas.">
+  <title>NIGHTWATCH UI — Interface systems for the unseen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/components.css">
+  <link rel="stylesheet" href="./src/motion.css">
+  <link rel="stylesheet" href="./demo/demo.css">
+  <link rel="stylesheet" href="./src/cyber.css">
+  <script type="module" src="./demo/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="site-shell">
+    <aside class="sidebar" aria-label="Navegação da biblioteca">
+      <a class="brand" href="#top" aria-label="Nightwatch UI, voltar ao início">
+        <svg class="brand-mark" viewBox="0 0 56 56" aria-hidden="true" fill="none"><path d="M8 42V13l16 17V13l24 29V13" stroke="currentColor" stroke-width="5" stroke-linecap="square"/><path d="M8 49h40" stroke="var(--nw-accent)" stroke-width="3"/></svg>
+        <span class="brand-text">NIGHTWATCH<span> / UI</span><small>INTERFACE SYSTEMS</small></span>
+      </a>
+      <div class="side-label">PLATAFORMA</div>
+      <nav class="side-nav" aria-label="Seções principais">
+        <a href="#overview" class="active"><span class="nav-index">00</span> Visão geral <span class="nav-deco">↗</span></a>
+        <a href="#urban"><span class="nav-index">01</span> City Grid</a>
+        <a href="#components"><span class="nav-index">02</span> Componentes</a>
+        <a href="#datashards"><span class="nav-index">03</span> DataShards</a>
+        <a href="#signals"><span class="nav-index">04</span> Protocolos</a>
+        <a href="#motion"><span class="nav-index">05</span> Movimento</a>
+        <a href="#docs"><span class="nav-index">06</span> Documentação</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="side-terminal" aria-label="Estado da biblioteca">
+        <div class="terminal-title"><span class="live-dot nw-signal-live" aria-hidden="true"></span> SYSTEM STATUS</div>
+        <dl><div><dt>BUILD</dt><dd>0.3.0 / BETA</dd></div><div><dt>CORE</dt><dd>VANILLA JS</dd></div><div><dt>NETWORK</dt><dd>NOT REQUIRED*</dd></div></dl>
+      </div>
+      <div class="sidebar-foot">* FONTES EXTERNAS SÃO OPCIONAIS<br>© 2026 NIGHTWATCH UI</div>
+    </aside>
+
+    <main id="main" class="main-panel">
+      <header class="topbar" id="top">
+        <div class="breadcrumb">LIBRARY <span>/</span> DESIGN OPERATIONS <span>/</span> <strong>OVERVIEW</strong></div>
+        <div class="top-actions">
+          <span class="top-chip"><span class="live-dot nw-signal-live" aria-hidden="true"></span> SYSTEM ONLINE</span>
+          <button id="command-trigger" class="nw-command-trigger" type="button" aria-haspopup="dialog" aria-controls="command-dialog">COMANDOS <kbd>⌘/Ctrl K</kbd></button>
+          <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Alternar tema" title="Alternar Cyber / Noir / Claro">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M19.1 4.9l-1.5 1.5M6.4 17.6l-1.5 1.5"/></svg>
+          </button>
+          <button id="keyboard-help-trigger" class="nw-help-trigger" type="button" aria-haspopup="dialog" aria-controls="keyboard-help-dialog" title="Ver atalhos de teclado">? ATALHOS</button>
+          <a class="top-link" href="#docs">READ DOCS <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <section class="hero" id="overview" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="hero-location"><span class="crosshair" aria-hidden="true">⌖</span> [ SECTOR 07 / INTERFACE COMMAND ]</p>
+          <h1 id="hero-title" class="hero-title nw-hover-glitch">OWN THE<br><em>SIGNAL.</em><br><span>STAY HUMAN.</span></h1>
+          <p class="hero-desc">Uma linguagem de interface nascida da cidade conectada: sinais, camadas, ruído e decisões. Cyberpunk de verdade — com código portátil, ergonomia e acessibilidade.</p>
+          <div class="hero-actions">
+            <a class="nw-button nw-button--primary" href="#urban">ABRIR CITY GRID <svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a>
+            <a class="nw-button nw-button--ghost" href="#signals">ABRIR DIAGNÓSTICO <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-attributes" aria-label="Características principais"><span>NO FRAMEWORK</span><span>CONTRASTE TESTÁVEL</span><span>REDUCED MOTION</span></div>
+        </div>
+        <div class="hero-visual" aria-label="Visualização decorativa de radar noturno; dados fictícios">
+          <div class="radar-top"><span>NW // SIGNAL MATRIX</span><span class="radar-coordinate">NO GPS <sup>DEMO</sup></span></div>
+          <div class="radar-field">
+            <svg class="radar-art" viewBox="0 0 460 410" fill="none" role="img" aria-label="Radar ilustrativo com círculos concêntricos e três pontos simulados">
+              <defs><pattern id="radar-grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="var(--nw-line)" stroke-width=".6" opacity=".7"/></pattern></defs>
+              <rect width="460" height="410" fill="url(#radar-grid)"/>
+              <g stroke="var(--nw-line-strong)" stroke-width="1" opacity=".8"><circle cx="230" cy="205" r="154"/><circle cx="230" cy="205" r="112"/><circle cx="230" cy="205" r="69"/><path d="M230 22v365M47 205h366"/></g>
+              <g class="nw-sweep"><path d="M230 205L230 51A154 154 0 0 1 364 282Z" fill="var(--nw-intel)" opacity=".055"/><path d="M230 205 230 51" stroke="var(--nw-intel)" stroke-width="2" opacity=".7"/></g>
+              <g><circle cx="230" cy="205" r="15" stroke="var(--nw-intel)" stroke-width="1.5"/><circle cx="230" cy="205" r="4" fill="var(--nw-intel)"/><circle cx="347" cy="127" r="5" fill="var(--nw-accent)"/><circle cx="347" cy="127" r="15" stroke="var(--nw-accent)" opacity=".6"/><circle cx="123" cy="247" r="4" fill="var(--nw-intel)"/><circle cx="298" cy="305" r="3" fill="var(--nw-intel)"/></g>
+              <g font-family="monospace" font-size="10" fill="var(--nw-muted)"><text x="357" y="121">NODE 03</text><text x="83" y="239">RELAY</text><text x="308" y="319">ECHO</text><text x="237" y="193">CORE</text></g>
+            </svg>
+            <div class="radar-cross tl"></div><div class="radar-cross tr"></div><div class="radar-cross bl"></div><div class="radar-cross br"></div>
+            <span class="radar-watermark">N / W</span>
+            <div class="hud-annotation hud-annotation--one" aria-hidden="true">PORT 0xA7 // LOCAL</div>
+            <div class="hud-annotation hud-annotation--two" aria-hidden="true">THREAT MODEL / SIMULATED</div>
+          </div>
+          <div class="radar-bottom"><span><b class="live-dot nw-signal-live" aria-hidden="true"></b> VISUAL SIMULATION</span><span>FREQ. 08.44 / STATIC DATA</span></div>
+        </div>
+      </section>
+
+      <div class="signal-strip" aria-label="Princípios"><span>N / ENCRYPTED LOOK</span><span>W / HUMAN CONTROLS</span><span>01 / CYBERPUNK INTERFACES</span><span>02 / ACCESSIBLE BY DESIGN</span></div>
+
+
+      <section class="section nw-urban-section" id="urban" aria-labelledby="urban-title">
+        <div class="section-header"><div><p class="section-code">MODULE / CITY-07 — VISUAL INTELLIGENCE</p><h2 id="urban-title">A cidade é o circuito<span class="title-dot">.</span></h2><p class="section-sub">HUD original com gramática de vigilância urbana e rave hacker. A interação é uma simulação local — sem conexão a câmeras, GPS ou rede.</p></div><span class="section-count">FAN KIT / VISUAL STUDY<br><strong>ORIGINAL IMPLEMENTATION</strong></span></div>
+        <div class="nw-ops-grid">
+          <div class="nw-cityboard" id="intel-map-root">
+            <div class="nw-module-bar"><span>VISUAL RELAY // GRID 07</span><span class="nw-live-label">CITY NODE TEST / LOCAL</span></div>
+            <div class="nw-citystage" aria-label="Diagrama ilustrativo de quatro nós de interface, sem localizações reais">
+              <svg class="nw-cityscape" viewBox="0 0 820 410" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="nw-streets" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="currentColor" stroke-width=".7"/></pattern></defs><rect width="820" height="410" fill="url(#nw-streets)"/><g fill="none" stroke="currentColor" opacity=".48" stroke-width="2"><path d="M0 344L94 295 131 319 212 191 294 219 332 120 426 169 499 87 584 135 680 80 820 127"/><path d="M48 410L174 228 279 319 401 141 532 225 820 173"/><path d="M0 196H142V110H216V270H337V46H412V307H533V160H634V301H820"/></g><g fill="none" stroke="var(--nw-intel)" opacity=".55" stroke-width="1.5" stroke-dasharray="5 11"><path d="M164 119L410 217 648 102 557 336 410 217"/></g></svg>
+              <button class="nw-map-node" data-node-id="N-07" type="button" style="--x:20%;--y:29%" aria-pressed="true"><span class="nw-node-core" aria-hidden="true"></span><b>N-07</b><small>RELAY</small></button>
+              <button class="nw-map-node" data-node-id="N-12" type="button" style="--x:50%;--y:53%" aria-pressed="false"><span class="nw-node-core" aria-hidden="true"></span><b>N-12</b><small>CROSSPOINT</small></button>
+              <button class="nw-map-node" data-node-id="N-19" type="button" style="--x:79%;--y:25%" aria-pressed="false"><span class="nw-node-core" aria-hidden="true"></span><b>N-19</b><small>ALERT</small></button>
+              <button class="nw-map-node" data-node-id="N-24" type="button" style="--x:68%;--y:83%" aria-pressed="false"><span class="nw-node-core" aria-hidden="true"></span><b>N-24</b><small>SAFE HOUSE</small></button>
+              <div class="nw-map-stamp" aria-hidden="true">NO REAL-WORLD TRACKING <span>///</span></div>
+            </div>
+            <div class="nw-map-readout" aria-live="polite" data-intel-selected>Selecione um nó para ver detalhes de demonstração.</div>
+          </div>
+          <div class="nw-ops-aside">
+            <div class="nw-threat" id="severity-root" data-severity="normal">
+              <div class="nw-module-bar"><span>ALERT STATES</span><span>TH-01</span></div>
+              <p class="nw-panel-label">NÍVEL DE SINAL / SIMULADO</p><output class="nw-threat-main" data-severity-status aria-live="polite">ESTÁVEL</output>
+              <p class="nw-threat-desc" data-severity-detail>Estados ilustrativos para testar um painel.</p>
+              <div class="nw-threat-actions" role="group" aria-label="Selecionar estado fictício"><button type="button" data-severity-select="normal" aria-pressed="true">NORMAL</button><button type="button" data-severity-select="attention" aria-pressed="false">ATENÇÃO</button><button type="button" data-severity-select="alert" aria-pressed="false">ALERTA</button></div>
+            </div>
+            <div class="nw-micro-card"><span class="nw-panel-label">SINAL // DECODIFICADO</span><div class="nw-scramble" id="scramble-label" tabindex="0">ZERO TRUST / HUMAN FIRST</div><p>Passe o mouse ou navegue com Tab. Efeito visual isolado; acessibilidade preservada.</p></div>
+          </div>
+        </div>
+        <div class="nw-lab-grid">
+          <article class="nw-field-console" id="console-root"><div class="nw-module-bar"><span>FIELD CONSOLE</span><span>CS-01 / SYNTHETIC</span></div><p>Replay de eventos fictícios. Sem execução de comandos ou acesso ao sistema.</p><ol class="nw-console-lines" data-console-lines aria-label="Saída simulada do terminal"></ol><div class="nw-console-actions"><button type="button" class="nw-button nw-button--signal" data-console-toggle aria-pressed="false">REPRODUZIR</button><button type="button" class="nw-button nw-button--ghost" data-console-step>PASSO</button><button type="button" class="nw-button nw-button--ghost" data-console-clear>LIMPAR</button></div></article>
+          <article class="nw-contrast" id="contrast-root"><div class="nw-module-bar"><span>CONTRAST LAB</span><span>WCAG 2.X</span></div><p>Auditoria de cores calculada localmente, sem alegar certificação WCAG completa.</p><div class="nw-contrast-inputs"><label> TEXTO (HEX)<input class="nw-input" data-contrast-fg type="text" value="#f6f7ff" pattern="#[0-9a-fA-F]{6}" maxlength="7"></label><label> FUNDO (HEX)<input class="nw-input" data-contrast-bg type="text" value="#11162c" pattern="#[0-9a-fA-F]{6}" maxlength="7"></label></div><div class="nw-contrast-sample" data-contrast-sample>THE CITY NEVER SLEEPS.</div><output class="nw-contrast-result" data-contrast-result aria-live="polite"></output></article>
+        </div>
+        <div class="nw-poster-intro"><h3>Visual DNA // Signal posters</h3><p>Três linguagens gráficas originais — cartazes digitais, tipografia de protesto e telemetria. Estudo visual inspirado nos kits oficiais da Ubisoft, sem copiar seus elementos.</p></div>
+        <div class="nw-poster-wall" aria-label="Três pôsteres originais de demonstração">
+          <article class="nw-poster nw-poster--one"><span>01 / INTERRUPT</span><strong>NOISE<br>IS A<br><i>SIGNAL.</i></strong><small>ENCRYPTED CITY / NW ORIGINAL</small></article>
+          <article class="nw-poster nw-poster--two"><span>02 / DECIPHER</span><strong>THE<br>UNSEEN<br>NETWORK</strong><small>EVERY NODE LEAVES A TRACE</small></article>
+          <article class="nw-poster nw-poster--three"><span>03 / RESIST</span><strong>RECLAIM<br>THE<br>INTERFACE</strong><small>HUMAN CONTROL / MACHINE SIGNAL</small></article>
+        </div>
+        <p class="nw-source-note">Referências oficiais: <a href="https://www.ubisoft.com/pt-br/games/watch-dogs-legion" rel="noopener noreferrer" target="_blank">Watch Dogs: Legion Fan Kit</a> e <a href="https://www.ubisoft.com/pt-br/games/watch-dogs-2" rel="noopener noreferrer" target="_blank">Watch Dogs 2 Fan Kit</a>. Nightwatch UI não é afiliado à Ubisoft.</p>
+      </section>
+
+      <section class="section" id="components" aria-labelledby="components-title">
+        <div class="section-header"><div><p class="section-code">MODULE / 01 — UI INVENTORY</p><h2 id="components-title">Superfícies de controle<span class="title-dot">.</span></h2><p class="section-sub">Primitivas de interface prontas para combinar, inspecionar e reutilizar.</p></div><span class="section-count">COMPONENT LIBRARY<br><strong>08 CORE + 10 MODULES</strong></span></div>
+        <div class="component-grid">
+          <article class="specimen specimen--wide">
+            <div class="specimen-head"><div><span class="spec-number">CP—001</span><h3>Actions / Buttons</h3></div><span class="nw-tag nw-tag--signal">READY</span></div>
+            <p class="spec-description">Hierarquia visual sem sacrificar estados de foco, carregamento ou desabilitado.</p>
+            <div class="action-showcase">
+              <button class="nw-button nw-button--primary" type="button" id="action-toast">EXECUTAR COMANDO <span aria-hidden="true">↗</span></button>
+              <button class="nw-button nw-button--signal" type="button" id="action-ping">ENVIAR SINAL <span aria-hidden="true">⌁</span></button>
+              <button class="nw-button nw-button--ghost" type="button" id="action-dialog">ABRIR MODAL</button>
+              <button class="nw-button" type="button" disabled>DESABILITADO</button>
+            </div>
+            <div class="specimen-foot"><span>4 VARIANTS / FOCUS VISIBLE</span><button class="code-trigger" type="button" data-copy="button" aria-label="Copiar exemplo HTML de botão">COPIAR HTML <span aria-hidden="true">↗</span></button></div>
+          </article>
+          <article class="specimen">
+            <div class="specimen-head"><div><span class="spec-number">CP—002</span><h3>Identity / Inputs</h3></div><span class="nw-tag nw-tag--signal">READY</span></div>
+            <p class="spec-description">Formulários claros, com rótulo persistente e validação acessível.</p>
+            <form id="demo-form" novalidate><label class="nw-label" for="demo-handle">IDENTIFICADOR</label><input class="nw-input" id="demo-handle" name="handle" autocomplete="off" placeholder="ex: night_operator" aria-describedby="handle-hint handle-error" required minlength="3"><span class="nw-hint" id="handle-hint">Mínimo de 3 caracteres. Nenhum dado é enviado.</span><div class="nw-field-error" id="handle-error" aria-live="polite"></div><button class="nw-button nw-button--ghost form-submit" type="submit">VALIDAR CAMPO <span aria-hidden="true">↗</span></button></form>
+            <div class="specimen-foot"><span>LABEL + ERROR STATE</span></div>
+          </article>
+          <article class="specimen">
+            <div class="specimen-head"><div><span class="spec-number">CP—003</span><h3>Signals / Status</h3></div><span class="nw-tag nw-tag--signal">READY</span></div>
+            <p class="spec-description">Estados comunicados por palavra, forma e cor — nunca apenas pela cor.</p>
+            <div class="status-stack"><div><span class="nw-tag nw-tag--signal">OPERACIONAL</span><span>Normal</span></div><div><span class="nw-tag nw-tag--warning">ATENÇÃO</span><span>Revisão</span></div><div><span class="nw-tag nw-tag--danger">FALHA</span><span>Ação necessária</span></div><div><span class="nw-tag">INATIVO</span><span>Sem monitoramento</span></div></div>
+            <div class="specimen-foot"><span>TEXT + COLOR</span></div>
+          </article>
+          <article class="specimen specimen--wide specimen--tabs" id="demo-tabs-root">
+            <div class="specimen-head"><div><span class="spec-number">CP—004</span><h3>Navigation / Tab system</h3></div><span class="nw-tag nw-tag--signal">READY</span></div>
+            <p class="spec-description">Navegue também com as setas, Home e End. Cada painel mantém seu estado sem recarregar a página.</p>
+            <div class="nw-tabs" role="tablist" aria-label="Módulos de demonstração"><button id="tab-intel" class="nw-tab" role="tab" type="button" aria-controls="panel-intel" aria-selected="true">INTELIGÊNCIA</button><button id="tab-network" class="nw-tab" role="tab" type="button" aria-controls="panel-network" aria-selected="false" tabindex="-1">REDE</button><button id="tab-security" class="nw-tab" role="tab" type="button" aria-controls="panel-security" aria-selected="false" tabindex="-1">SEGURANÇA</button></div>
+            <div id="panel-intel" class="nw-tabpanel" role="tabpanel" tabindex="0" aria-labelledby="tab-intel"><span class="panel-metadata">INTEL / MODULE STATUS</span><p>Fluxo sem dependências e comportamento previsível. Seleção controlada por atributos ARIA.</p></div>
+            <div id="panel-network" class="nw-tabpanel" role="tabpanel" tabindex="0" aria-labelledby="tab-network" hidden><span class="panel-metadata">NETWORK / MODULE STATUS</span><p>Nenhuma chamada de rede é feita por esta demonstração. O sistema pode funcionar localmente.</p></div>
+            <div id="panel-security" class="nw-tabpanel" role="tabpanel" tabindex="0" aria-labelledby="tab-security" hidden><span class="panel-metadata">SAFETY / MODULE STATUS</span><p>Sem HTML dinâmico não confiável: notificações usam textContent e os diálogos preservam o foco nativo.</p></div>
+            <div class="specimen-foot"><span>ARROW / HOME / END</span><button class="code-trigger" type="button" data-copy="tabs">COPIAR JS <span aria-hidden="true">↗</span></button></div>
+          </article>
+          <article class="specimen">
+            <div class="specimen-head"><div><span class="spec-number">CP—005</span><h3>Disclosure / Accordion</h3></div><span class="nw-tag nw-tag--signal">READY</span></div>
+            <p class="spec-description">Comportamento nativo com teclado, sem scripts extras.</p>
+            <details class="nw-accordion"><summary>O que é este protocolo?</summary><div>Uma interface demonstra estados de forma compreensível. O visual de vigilância é narrativo: esta biblioteca não coleta dados nem rastreia pessoas.</div></details>
+            <div class="specimen-foot"><span>NATIVE HTML DETAILS</span></div>
+          </article>
+          <article class="specimen">
+            <div class="specimen-head"><div><span class="spec-number">CP—006</span><h3>Progress / Telemetry</h3></div><span class="nw-tag nw-tag--signal">READY</span></div>
+            <p class="spec-description">Progresso acessível e explícito, acompanhado de valor legível.</p>
+            <div class="progress-head"><label for="demo-progress">VERIFICAÇÃO DO SISTEMA</label><output id="progress-output" for="demo-progress">64%</output></div>
+            <progress class="nw-progress" id="demo-progress" value="64" max="100">64%</progress>
+            <button class="nw-button nw-button--ghost progress-button" type="button" id="progress-button">AVANÇAR TESTE</button>
+            <div class="specimen-foot"><span>PROGRESS + OUTPUT</span></div>
+          </article>
+        </div>
+      </section>
+
+
+      <section class="section" id="datashards" aria-labelledby="shards-title">
+        <div class="section-header"><div><p class="section-code">MODULE / 02 — PROJECT INTELLIGENCE</p><h2 id="shards-title">DataShards<span class="title-dot">.</span></h2><p class="section-sub">Uma lista pesquisável de projetos para portfólios — sem presumir que um exemplo é um trabalho concluído.</p></div><span class="section-count">CP—009 / LOCAL DATA<br><strong>FILTER + SEARCH</strong></span></div>
+        <div class="shard-lab" id="shards-root">
+          <div class="shard-toolbar"><div class="shard-search"><label class="nw-label" for="shards-query">BUSCAR PROJETOS</label><input id="shards-query" class="nw-input" type="search" data-shards-query placeholder="Ex.: CSS, sensores, acessibilidade" autocomplete="off"></div><div class="shard-toolbar-meta"><span class="nw-tag nw-tag--warning">DADOS ILUSTRATIVOS</span><output id="shards-count" data-shards-count aria-live="polite"></output></div></div>
+          <div class="nw-shard-filters" role="group" aria-label="Filtrar projetos por área">
+            <button type="button" data-shards-filter="todos" aria-pressed="true">TODOS</button>
+            <button type="button" data-shards-filter="interface" aria-pressed="false">INTERFACES</button>
+            <button type="button" data-shards-filter="agentes" aria-pressed="false">AGENTES</button>
+            <button type="button" data-shards-filter="embarcados" aria-pressed="false">EMBARCADOS</button>
+          </div>
+          <div class="nw-shard-results" id="shards-results" data-shards-results aria-label="Resultados dos projetos"></div>
+          <p class="shard-disclaimer">Os cartões são exemplos editáveis em <code>demo/data/projects.js</code>. Não representam publicações, integração com GitHub ou projetos finalizados.</p>
+        </div>
+      </section>
+
+      <section class="section section--diagnostics" id="signals" aria-labelledby="signals-title">
+        <div class="section-header"><div><p class="section-code">MODULE / 03 — RESILIENCE PROTOCOL</p><h2 id="signals-title">Observe. Detecte. Recupere<span class="title-dot">.</span></h2><p class="section-sub">Watchdog real em JavaScript, demonstrado com uma fonte de sinais simulada.</p></div><span class="section-count">CLIENT-SIDE / NO TRACKING<br><strong>LOCAL ONLY</strong></span></div>
+        <div class="diagnostics">
+          <div class="diagnostics-main">
+            <div class="diagnostics-title"><span class="live-dot nw-signal-live" aria-hidden="true"></span> HEARTBEAT MONITOR <span class="diag-id">WD—001</span></div>
+            <div class="diag-status-row"><div><span class="diag-caption">CURRENT HEALTH</span><div id="watchdog-status" class="diag-big-status" aria-live="polite">INICIALIZANDO</div></div><span id="watchdog-chip" class="nw-tag">AGUARDANDO</span></div>
+            <div class="heartbeat-visual" aria-hidden="true"><svg viewBox="0 0 720 112" preserveAspectRatio="none" fill="none"><path d="M0 57H119l18-12 16 24 22-52 25 78 23-38h97l16-13 17 26 22-52 24 76 22-37h78l20-12 16 24 24-50 24 76 20-38h145" stroke="var(--nw-intel)" stroke-width="2.4" vector-effect="non-scaling-stroke"/></svg><span class="heart-scan nw-scanline"></span></div>
+            <div class="watchdog-metrics"><div><span>TIMEOUT</span><strong>3.5s</strong></div><div><span>RETRIES</span><strong>01 / MAX</strong></div><div><span>MODE</span><strong>DEMO</strong></div></div>
+            <div class="watchdog-actions"><button id="simulate-failure" class="nw-button nw-button--primary" type="button">SIMULAR INTERRUPÇÃO</button><button id="simulate-hard-failure" class="nw-button nw-button--ghost" type="button">SIMULAR FALHA DEFINITIVA</button><button id="manual-reset" class="nw-button nw-button--ghost" type="button">REINICIAR MONITOR</button></div>
+            <p class="demo-warning">Simulação local. Não monitora processos, servidores, arquivos ou sistemas externos.</p>
+          </div>
+          <div class="diagnostics-log"><div class="log-heading"><span>EVENT LOG <small>/ SEQUÊNCIA LOCAL</small></span><span class="log-actions"><button class="code-trigger" id="export-log" type="button">EXPORTAR JSON</button><button class="code-trigger" id="clear-log" type="button">LIMPAR</button></span></div><ol id="event-log" aria-label="Registro de eventos" aria-live="polite" aria-relevant="additions"><li class="log-empty">Aguardando eventos do monitor...</li></ol><p class="log-bottom">RETENTION / IN MEMORY ONLY<br>MAX RECORDS / 20</p></div>
+        </div>
+      </section>
+
+      <section class="section nw-trace-section" aria-labelledby="trace-title"><div class="section-header"><div><p class="section-code">MODULE / WD—003 — TRANSITIONS</p><h2 id="trace-title">Rastro de estados<span class="title-dot">.</span></h2><p class="section-sub">Histórico limitado dos últimos oito estados reais do watchdog da demonstração. Um callback de recuperação, sozinho, nunca marca saúde.</p></div></div><ol id="watchdog-trace" class="nw-trace" aria-label="Últimos estados do monitor"></ol></section>
+
+      <section class="section" id="motion" aria-labelledby="motion-title"><div class="section-header"><div><p class="section-code">MODULE / 04 — MOTION ARCHITECTURE</p><h2 id="motion-title">Movimento com propósito<span class="title-dot">.</span></h2><p class="section-sub">A linguagem visual opera com microinterações discretas e prevê a preferência por movimento reduzido.</p></div></div><div class="motion-controls"><p>O sistema operacional sempre tem prioridade ao solicitar movimento reduzido. Você também pode desativar os efeitos manualmente.</p><button id="motion-toggle" class="nw-button nw-button--ghost" type="button" aria-pressed="false">REDUZIR EFEITOS</button></div><div class="motion-grid"><div class="motion-cell"><span class="motion-number">M—01</span><div class="motion-display"><span class="demo-glitch nw-hover-glitch" tabindex="0" aria-label="N barra W, demonstração de glitch visual">N / W</span></div><h3>Glitch no hover</h3><p>Interferência breve, acionada pelo ponteiro; o conteúdo permanece legível e não muda de posição no fluxo.</p></div><div class="motion-cell"><span class="motion-number">M—02</span><div class="motion-display"><div class="demo-beacon nw-signal-live"></div></div><h3>Heartbeat visual</h3><p>Indica estados de interface. A mensagem textual de status continua disponível sem animação.</p></div><div class="motion-cell"><span class="motion-number">M—03</span><div class="motion-display"><div class="demo-orbit"><div class="nw-sweep orbit-line"></div><div class="orbit-center"></div></div></div><h3>Radar / sweep</h3><p>Decoração simulada. Pausa efetiva sob <code>prefers-reduced-motion: reduce</code>.</p></div></div></section>
+
+      <section class="section doc-section" id="docs" aria-labelledby="docs-title"><div class="section-header"><div><p class="section-code">MODULE / 05 — DEVELOPMENT HANDOFF</p><h2 id="docs-title">Documentação que evolui<span class="title-dot">.</span></h2><p class="section-sub">Uma biblioteca real precisa ser adotável, testável e fácil de manter.</p></div></div><div class="docs-layout"><div class="docs-copy"><h3>Menos espetáculo. Mais sistema.</h3><p>Os tokens centralizam decisões. Os componentes têm contratos de uso. As interações são separadas da demonstração e o watchdog é testado sem precisar de navegador.</p><ul class="doc-list"><li><span>01</span> Tokens e componentes em CSS independente</li><li><span>02</span> JavaScript modular sem framework</li><li><span>03</span> Testes unitários e critérios WCAG</li><li><span>04</span> Zettelkasten Markdown e sessões de 30 min</li></ul><a class="nw-button nw-button--signal" href="./docs/START-HERE.md">ABRIR ÍNDICE MARKDOWN <span aria-hidden="true">↗</span></a></div><div class="code-window"><div class="code-window-head"><span>QUICK START</span><span>HTML / ES MODULES</span></div><pre class="nw-code"><code>&lt;link rel="stylesheet"
+  href="./src/components.css"&gt;
+&lt;link rel="stylesheet"
+  href="./src/motion.css"&gt;
+
+&lt;button class="nw-button
+  nw-button--primary"&gt;
+  AÇÃO PRINCIPAL
+&lt;/button&gt;
+
+&lt;script type="module"&gt;
+  import { HeartbeatWatchdog }
+    from './src/js/index.js';
+&lt;/script&gt;</code></pre><button class="code-trigger code-copy" type="button" data-copy="quickstart">COPIAR EXEMPLO <span aria-hidden="true">↗</span></button></div></div></section>
+      <footer class="site-footer"><div class="footer-mark">NIGHTWATCH<span>.</span></div><p>PRECISION IS THE DIFFERENCE.<br>ORIGINAL INTERFACE SYSTEM / BUILD 0.3.0</p><a href="#top">RETORNAR AO TOPO ↑</a></footer>
+    </main>
+  </div>
+  <dialog class="nw-dialog" id="demo-dialog" aria-labelledby="dialog-title"><h2 id="dialog-title">Protocolo de confirmação</h2><p>Este é um diálogo nativo do navegador. Pressione Escape ou utilize o botão para fechar. Nenhuma operação externa é executada.</p><form method="dialog"><button type="submit" class="nw-button nw-button--primary">CONFIRMAR E FECHAR</button></form></dialog>
+  <dialog class="nw-dialog nw-command-dialog" id="command-dialog" aria-labelledby="command-title">
+    <div class="nw-command-head"><div><h2 id="command-title">Centro de comandos</h2><p>Pesquise ações locais. Nenhum comando executa operações externas.</p></div><form method="dialog"><button class="nw-command-close" type="submit" aria-label="Fechar paleta">×</button></form></div>
+    <label class="nw-label" for="command-input">FILTRAR COMANDOS</label>
+    <input class="nw-input" type="search" id="command-input" autocomplete="off" placeholder="Digite uma ação ou seção" aria-controls="command-results" aria-describedby="command-hint">
+    <p id="command-hint" class="nw-hint">Enter executa a primeira opção. ↓ navega, Escape fecha.</p>
+    <div class="nw-command-result-head"><span>COMANDOS DISPONÍVEIS</span><output id="command-count"></output></div>
+    <div class="nw-command-results" id="command-results" aria-label="Comandos disponíveis"></div>
+  </dialog>
+  <dialog class="nw-dialog nw-case-dialog" id="case-dialog" aria-labelledby="case-dialog-title"><p class="nw-panel-label">DOSSIER / DADOS ILUSTRATIVOS</p><p class="nw-case-id" data-case-id>--</p><h2 id="case-dialog-title" data-case-title>Ficha do projeto</h2><p data-case-summary>Dados sem evidência de publicação.</p><div class="nw-case-data"><span>ESTADO</span><strong data-case-status>EXEMPLO</strong></div><div class="nw-case-tags" data-case-tags></div><p>Dados de exemplo. Não representam um projeto implementado ou auditado.</p><form method="dialog"><button class="nw-button nw-button--primary" type="submit">FECHAR FICHA</button></form></dialog>
+  <dialog class="nw-dialog nw-help-dialog" id="keyboard-help-dialog" aria-labelledby="keyboard-help-title"><h2 id="keyboard-help-title">Mapa de atalhos</h2><p>Atalhos locais de navegação. Sem ações privilegiadas.</p><dl class="nw-shortcut-list"><div><dt><kbd>Ctrl</kbd> + <kbd>K</kbd></dt><dd>Paleta de comandos</dd></div><div><dt><kbd>?</kbd></dt><dd>Abrir esta ajuda</dd></div><div><dt><kbd>Esc</kbd></dt><dd>Fechar diálogo nativo</dd></div><div><dt><kbd>Tab</kbd></dt><dd>Percorrer controles</dd></div></dl><form method="dialog"><button class="nw-button nw-button--signal" type="submit">ENTENDI</button></form></dialog>
+  <div class="nw-toast-region" id="toast-region" aria-label="Notificações"></div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+/** Renders a bounded, read-only state history without implying real infrastructure telemetry. */
+export const TRACE_STATES=Object.freeze(['idle','waiting','healthy','stalled','recovering','failed']);
+export function reduceTrace(history,event,limit=8){if(!TRACE_STATES.includes(event?.state))return history.slice();return [...history,{state:event.state,detail:String(event.detail??'')}].slice(-Math.max(1,limit));}
+export function renderTrace(root,history){if(!root)return;root.replaceChildren(...history.map((e,i)=>{const li=document.createElement('li');li.dataset.state=e.state;const text=document.createElement('span');text.textContent=String(i+1).padStart(2,'0')+' / '+e.state.toUpperCase();const desc=document.createElement('small');desc.textContent=e.detail;li.append(text,desc);return li;}));}

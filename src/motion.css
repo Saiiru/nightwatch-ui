@@ -1,0 +1,19 @@
+/* Movimento orientado a feedback. A UI funciona completamente sem animação. */
+@keyframes nw-signal { 50% { opacity:.5; box-shadow:0 0 0 6px transparent; } }
+@keyframes nw-sweep { to { transform:rotate(360deg); } }
+@keyframes nw-scan { to { transform:translateY(140%); } }
+@keyframes nw-glitch { 0%,88%,100% {clip-path:inset(0 0 0 0);transform:translate(0)} 90% {clip-path:inset(18% 0 56% 0);transform:translate(2px,-1px)} 93% {clip-path:inset(60% 0 10% 0);transform:translate(-2px,1px)} 96% {clip-path:inset(8% 0 82% 0);transform:translate(1px,0)} }
+.nw-signal-live { animation:nw-signal 2.5s ease-in-out infinite; }
+.nw-hover-glitch:hover { animation:nw-glitch .55s steps(1,end) 1; }
+.nw-sweep { animation:nw-sweep 9s linear infinite; transform-origin:center; }
+.nw-scanline { animation:nw-scan 11s linear infinite; pointer-events:none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; }
+}
+/* Manual reduced-motion preference complements, never overrides, the system preference. */
+[data-nw-motion="reduced"] *,[data-nw-motion="reduced"] *::before,[data-nw-motion="reduced"] *::after {
+  animation-duration:.01ms !important;animation-iteration-count:1 !important;
+  transition-duration:.01ms !important;scroll-behavior:auto !important;
+}
+.nw-hover-glitch:focus-visible {animation:nw-glitch .55s steps(1,end) 1;}
+@media(prefers-reduced-motion:reduce){.nw-hover-glitch:focus-visible {animation:none !important;}}
