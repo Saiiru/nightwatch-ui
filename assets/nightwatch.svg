@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-labelledby="title desc">
+<title id="title">Nightwatch UI — Design once, adapt anywhere</title>
+<desc id="desc">Identidade do projeto: fundo grafite, detalhes em verde claro e vermelho, componentes para Web, QML, LVGL e IA.</desc>
+<rect width="900" height="284" fill="#0b1110"/>
+<path d="M0 .5H899.5V283.5H.5Z" fill="none" stroke="#a9beb3" stroke-opacity=".30"/>
+<path d="M0 0H116V6H0Z" fill="#ee6674"/>
+<g stroke="#a9beb3" stroke-opacity=".25" fill="none"><path d="M36 53H864M36 214H864M36 248H864"/><path d="M588 66V203"/></g>
+<g font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace">
+<text x="36" y="35" font-size="12" letter-spacing="2" fill="#9ce8bf">01 / SISTEMAS DE INTERFACE</text>
+<text x="864" y="35" font-size="11" letter-spacing="1" fill="#a9beb3" text-anchor="end">SAIRU / NIGHTWATCH</text>
+<text x="32" y="119" font-size="63" font-weight="700" letter-spacing="-4" fill="#e3eee7">NIGHTWATCH</text>
+<text x="36" y="157" font-size="31" font-weight="700" letter-spacing="3" fill="#9ce8bf">UI LIBRARY</text>
+<text x="36" y="190" font-size="15" fill="#a9beb3">Uma linguagem. Mais de uma plataforma.</text>
+<text x="616" y="87" font-size="11" letter-spacing="2" fill="#ee6674">DESTINOS</text>
+<text x="616" y="118" font-size="18" fill="#e3eee7">WEB / HTML</text>
+<text x="616" y="145" font-size="18" fill="#e3eee7">QML / QT QUICK</text>
+<text x="616" y="172" font-size="18" fill="#e3eee7">LVGL / EMBARCADOS</text>
+<text x="616" y="198" font-size="13" fill="#9ce8bf">AGENTES / IA</text>
+<text x="36" y="237" font-size="12" fill="#a9beb3">COMPONENTES · TOKENS · ESTADOS · INTERAÇÕES</text>
+<text x="36" y="271" font-size="10" letter-spacing="1.5" fill="#a9beb3">DESENVOLVER / INVESTIGAR / REUTILIZAR</text>
+<text x="864" y="271" font-size="10" fill="#9ce8bf" text-anchor="end">NW / 01</text>
+</g>
+</svg>
