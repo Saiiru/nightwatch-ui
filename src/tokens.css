@@ -76,3 +76,59 @@
  --nw-shadow:0 18px 58px rgba(0,0,0,.45);
  --nw-violet:#ad83ff;--nw-yellow:#f7e15b;
 }
+
+
+/* Nightforge Noir — colors from Saiiru/nightforge-dotfiles Glyph schemes.js;
+   semantic web mapping, not an import of the Quickshell implementation. */
+[data-nw-theme="nightforge"] {
+  color-scheme: dark;
+  --nw-bg: #0D1314;
+  --nw-bg-2: #151D1F;
+  --nw-surface: #151D1F;
+  --nw-surface-2: #202C2E;
+  --nw-surface-3: #2C3A3B;
+  --nw-line: #425351;
+  --nw-line-strong: #61776F;
+  --nw-text: #E4EBE8;
+  --nw-muted: #B7C7C0;
+  --nw-subtle: #93A6A0;
+  --nw-accent: #98CBB1;
+  --nw-accent-text: #0D1314;
+  --nw-intel: #8EBAA2;
+  --nw-intel-text: #0D1314;
+  --nw-warning: #D1B67A;
+  --nw-danger: #CB7678;
+  --nw-grid: rgba(152,203,177,.08);
+  --nw-outline: #98CBB1;
+  --nw-focus-ring: 0 0 0 3px #0D1314, 0 0 0 5px var(--nw-outline);
+  --nw-shadow: 0 14px 40px rgba(0,0,0,.35);
+}
+
+/* CyberArch Neon — colors defined in Nightforge in Dec 2026.
+   Additional line/hover/warning shades are Nightwatch semantic extensions. */
+[data-nw-theme="cyberarch"] {
+  color-scheme: dark;
+  --nw-bg: #0A0B0F;
+  --nw-bg-2: #101217;
+  --nw-surface: #13151B;
+  --nw-surface-2: #202631;
+  --nw-surface-3: #2A3240;
+  --nw-line: #3E4B5B;
+  --nw-line-strong: #697A90;
+  --nw-text: #E6E8EF;
+  --nw-muted: #B7BECC;
+  --nw-subtle: #969BAA;
+  --nw-accent: #BD9DFF;
+  --nw-accent-text: #0A0B0F;
+  --nw-intel: #5EF1FF;
+  --nw-intel-text: #0A0B0F;
+  --nw-warning: #F2CD88;
+  --nw-danger: #F2788C;
+  --nw-grid: rgba(94,241,255,.07);
+  --nw-outline: #5EF1FF;
+  --nw-focus-ring: 0 0 0 3px #0A0B0F, 0 0 0 5px var(--nw-outline);
+  --nw-shadow: 0 18px 58px rgba(0,0,0,.43);
+  --nw-violet: #BD9DFF;
+  --nw-green: #50FA7B;
+  --nw-yellow: #F2CD88;
+}
