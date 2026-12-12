@@ -14,9 +14,9 @@ installTabs($('demo-tabs-root'));
 const themeStore = (()=>{try {return localStorage;}catch{return null;}})();
 function applyTheme(name) {
   setTheme(document.documentElement, name, themeStore);
-  const labels={cyber:'Cyberpunk',night:'Noir',day:'Claro'};
+  const labels={cyber:'Cyberpunk',night:'Noir',day:'Claro',nightforge:'Nightforge Noir',cyberarch:'CyberArch Neon'};
   $('theme-toggle').setAttribute('aria-label',`Tema atual ${labels[name]}. Alternar para ${labels[nextTheme(name)]}`);
-  const samples={cyber:['#f6f7ff','#11162c'],night:['#f1f5f5','#121d26'],day:['#102529','#f9fcfa']};
+  const samples={cyber:['#f6f7ff','#11162c'],night:['#f1f5f5','#121d26'],day:['#102529','#f9fcfa'],nightforge:['#E4EBE8','#151D1F'],cyberarch:['#E6E8EF','#13151B']};
   $('contrast-root').querySelector('[data-contrast-fg]').value=samples[name][0];
   const background=$('contrast-root').querySelector('[data-contrast-bg]');background.value=samples[name][1];
   background.dispatchEvent(new Event('input'));
@@ -34,7 +34,7 @@ installCommandPalette({
   {id:'shards',label:'Filtrar DataShards',description:'Ir para os projetos de demonstração',keywords:'busca projetos portfolio',run:()=>{location.hash='datashards';$('shards-query').focus({preventScroll:true});}},
   {id:'diagnostics',label:'Abrir diagnóstico',description:'Inspecionar heartbeat e log local',keywords:'watchdog monitor',run:()=>{location.hash='signals';}},
   {id:'motion',label:'Configurar animações',description:'Ir para preferências de movimento',keywords:'efeitos acessibilidade glitch',run:()=>{location.hash='motion';$('motion-toggle').focus({preventScroll:true});}},
-  {id:'theme',label:'Alternar tema',description:'Trocar entre temas claro e escuro',keywords:'aparência',run:()=>applyTheme(document.documentElement.dataset.nwTheme==='night'?'day':'night')},
+  {id:'theme',label:'Alternar tema',description:'Percorrer os temas da biblioteca',keywords:'aparência cyberarch nightforge neon noir',run:()=>applyTheme(nextTheme(document.documentElement.dataset.nwTheme))},
   {id:'docs',label:'Ler documentação',description:'Localizar o guia de adoção e Markdown',keywords:'README zettelkasten',run:()=>{location.hash='docs';}}
  ]
 });

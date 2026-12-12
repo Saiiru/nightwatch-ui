@@ -1,0 +1,4 @@
+.nw-progress { appearance:none; width:100%; height:7px; border:0; border-radius:999px; overflow:hidden; background:var(--nw-surface-3); }
+.nw-progress::-webkit-progress-bar { background:var(--nw-surface-3); }
+.nw-progress::-webkit-progress-value { background:var(--nw-intel); }
+.nw-progress::-moz-progress-bar { background:var(--nw-intel); }

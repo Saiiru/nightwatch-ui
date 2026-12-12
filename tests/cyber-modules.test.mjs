@@ -17,8 +17,8 @@ test('Cyber é o novo tema inicial; os dois temas anteriores ainda são válidos
  assert.equal(getPreferredTheme({getItem:()=> 'cyber'}),'cyber');
 });
 test('ciclo de tema repete sem estados estranhos',()=>{
- assert.deepEqual(NIGHTWATCH_THEMES,['cyber','night','day']);
- assert.equal(nextTheme('cyber'),'night');assert.equal(nextTheme('night'),'day');assert.equal(nextTheme('day'),'cyber');
+ assert.deepEqual(NIGHTWATCH_THEMES,['cyber','night','day','nightforge','cyberarch']);
+ assert.equal(nextTheme('cyber'),'night');assert.equal(nextTheme('night'),'day');assert.equal(nextTheme('day'),'nightforge');assert.equal(nextTheme('nightforge'),'cyberarch');assert.equal(nextTheme('cyberarch'),'cyber');
  assert.equal(nextTheme('banana'),'cyber');
 });
 test('setter aceita Cyber e rejeita desconhecido',()=>{

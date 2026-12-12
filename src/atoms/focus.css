@@ -1,0 +1,1 @@
+.nw-button:focus-visible, .nw-icon-button:focus-visible, .nw-tab:focus-visible, .nw-input:focus-visible, .nw-select:focus-visible, .nw-checkbox:focus-visible, .nw-accordion summary:focus-visible, .nw-toast button:focus-visible { outline:none; box-shadow:var(--nw-focus-ring); }

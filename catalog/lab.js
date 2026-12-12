@@ -1,0 +1,11 @@
+import {getPreferredTheme,setTheme,installTabs,createToast,openDialog,installMotionSwitch,HeartbeatWatchdog} from '../src/js/index.js';
+const $=id=>document.getElementById(id);
+const root=document.documentElement, store=(()=>{try{return localStorage}catch{return null}})();
+const cards=[...document.querySelectorAll('[data-theme]')], selector=$('theme-select');
+const tokenNames=['bg','surface','surface-2','text','muted','accent','intel','warning','danger'];
+function theme(name){setTheme(root,name,store);selector.value=name;cards.forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.theme===name)));const css=getComputedStyle(root);$('tokens').replaceChildren(...tokenNames.map(n=>{const v=css.getPropertyValue('--nw-'+n).trim(),d=document.createElement('div'),sw=document.createElement('i');sw.style.background=v;sw.setAttribute('aria-hidden','true');d.append(sw,document.createTextNode(n+' / '+v));return d;}));}
+cards.forEach(c=>c.addEventListener('click',()=>theme(c.dataset.theme)));selector.addEventListener('change',()=>theme(selector.value));theme(getPreferredTheme(store));
+installMotionSwitch($('motion'),{storage:store});installTabs($('tabs'));$('open-dialog').addEventListener('click',()=>openDialog($('dialog')));document.querySelectorAll('[data-toast]').forEach(b=>b.addEventListener('click',()=>createToast($('toast'),{message:'Ação local demonstrada: '+b.textContent,duration:0})));
+let clock=0;const labels={idle:'Inativo',waiting:'Aguardando heartbeat',healthy:'Operacional',stalled:'Sem heartbeat',recovering:'Recuperação em andamento',failed:'Falha / ação manual'};
+const watch=new HeartbeatWatchdog({now:()=>clock,timeoutMs:1000,intervalMs:60000,maxRetries:1,onRecover:()=>true,onChange:e=>{$('watch-state').textContent=labels[e.state];$('watch-detail').textContent=e.detail;const li=document.createElement('li');li.textContent=labels[e.state]+' — '+e.detail;$('trace').prepend(li);while($('trace').children.length>8)$('trace').lastElementChild.remove();}});
+watch.start();$('beat').addEventListener('click',()=>watch.beat());$('timeout').addEventListener('click',()=>{clock+=1001;watch.check()});$('reset').addEventListener('click',()=>watch.reset());window.addEventListener('pagehide',()=>watch.stop(),{once:true});

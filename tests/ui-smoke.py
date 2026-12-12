@@ -15,8 +15,9 @@ with sync_playwright() as p:
     assert page.locator('html').get_attribute('data-nw-theme')=='night'
     page.locator('#theme-toggle').click()
     assert page.locator('html').get_attribute('data-nw-theme')=='day'
-    page.locator('#theme-toggle').click()
-    assert page.locator('html').get_attribute('data-nw-theme')=='cyber'
+    for theme in ('nightforge','cyberarch','cyber'):
+        page.locator('#theme-toggle').click()
+        assert page.locator('html').get_attribute('data-nw-theme')==theme
     # City Grid is an accessible, entirely synthetic node map.
     page.locator('[data-node-id="N-19"]').click()
     assert page.locator('#severity-root').get_attribute('data-severity')=='alert'

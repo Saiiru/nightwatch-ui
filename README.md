@@ -75,6 +75,8 @@ A direção técnica está descrita em [Portabilidade e contratos](docs/PORTABIL
 
 ## Catálogo e documentação
 
+[Laboratório atômico](catalog/index.html) · [Contratos e importações](docs/ATOMIC.md). Três identidades principais e duas alternativas compatíveis.
+
 A vitrine atual reúne temas Cyber/Noir/Claro, Command Palette, DataShards, indicadores de alerta, console de eventos, grid de nós, verificações de contraste, glitch com movimento reduzido e um watchdog local com histórico. Os eventos e projetos exibidos na demonstração são fictícios.
 
 - [Contrato visual](DESIGN.md) — estética, tokens, estados e regras de movimento.

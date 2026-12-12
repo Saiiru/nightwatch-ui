@@ -1,0 +1,23 @@
+[data-nw-theme="nightforge"] {
+  color-scheme: dark;
+  --nw-bg: #0D1314;
+  --nw-bg-2: #151D1F;
+  --nw-surface: #151D1F;
+  --nw-surface-2: #202C2E;
+  --nw-surface-3: #2C3A3B;
+  --nw-line: #425351;
+  --nw-line-strong: #61776F;
+  --nw-text: #E4EBE8;
+  --nw-muted: #B7C7C0;
+  --nw-subtle: #93A6A0;
+  --nw-accent: #98CBB1;
+  --nw-accent-text: #0D1314;
+  --nw-intel: #8EBAA2;
+  --nw-intel-text: #0D1314;
+  --nw-warning: #D1B67A;
+  --nw-danger: #CB7678;
+  --nw-grid: rgba(152,203,177,.08);
+  --nw-outline: #98CBB1;
+  --nw-focus-ring: 0 0 0 3px #0D1314, 0 0 0 5px var(--nw-outline);
+  --nw-shadow: 0 14px 40px rgba(0,0,0,.35);
+}

@@ -1,0 +1,4 @@
+.nw-tabs { display:flex; gap:.3rem; flex-wrap:wrap; border-bottom:1px solid var(--nw-line); }
+.nw-tab { color:var(--nw-muted); cursor:pointer; background:transparent; border:0; border-bottom:2px solid transparent; min-height:44px; padding:.7rem .95rem; font:700 .75rem var(--nw-font-display); letter-spacing:.035em; }
+.nw-tab[aria-selected="true"] { color:var(--nw-text); border-color:var(--nw-accent); background:var(--nw-surface-2); }
+.nw-tabpanel { padding:1.2rem 0 .2rem; }
