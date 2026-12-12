@@ -1,0 +1,3 @@
+.nw-accordion { border:1px solid var(--nw-line); border-radius:var(--nw-radius-sm); background:var(--nw-bg-2); }
+.nw-accordion summary { cursor:pointer; padding:1rem 1.15rem; font:700 .87rem var(--nw-font-display); }
+.nw-accordion > div { padding:0 1.15rem 1.15rem; color:var(--nw-muted); font-size:.86rem; }

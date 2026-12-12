@@ -1,0 +1,9 @@
+[data-nw-theme="cyber"] {
+ color-scheme: dark;
+ --nw-bg:#070817;--nw-bg-2:#0d1024;--nw-surface:#11162c;--nw-surface-2:#1b2440;--nw-surface-3:#273252;
+ --nw-line:#39466e;--nw-line-strong:#7484af;--nw-text:#f6f7ff;--nw-muted:#c9d2ef;--nw-subtle:#a7b4d4;
+ --nw-accent:#fc4a9b;--nw-accent-text:#24051b;--nw-intel:#65faff;--nw-intel-text:#05222b;
+ --nw-warning:#f7e15b;--nw-danger:#ff6b7a;--nw-grid:rgba(101,250,255,.105);--nw-outline:#bafaff;
+ --nw-shadow:0 18px 58px rgba(0,0,0,.45);
+ --nw-violet:#ad83ff;--nw-yellow:#f7e15b;
+}

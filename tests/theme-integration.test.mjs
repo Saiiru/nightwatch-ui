@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {NIGHTWATCH_THEMES,nextTheme,getPreferredTheme,setTheme} from '../src/js/core.js';
 import {contrastRatio} from '../src/js/contrast.js';
 
-const css = readFileSync(new URL('../src/tokens.css',import.meta.url),'utf8');
+const css = ['nightforge','cyberarch'].map(name=>readFileSync(new URL('../src/themes/'+name+'.css',import.meta.url),'utf8')).join('\n');
 
 test('new Nightforge palettes are selectable without breaking the default', () => {
   assert.deepEqual(NIGHTWATCH_THEMES,['cyber','night','day','nightforge','cyberarch']);

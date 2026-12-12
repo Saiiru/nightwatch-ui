@@ -1,0 +1,6 @@
+.nw-label { display:block; margin:0 0 .5rem; color:var(--nw-text); font:700 .75rem var(--nw-font-display); letter-spacing:.08em; }
+.nw-hint { display:block; margin:.45rem 0 0; font-size:.79rem; color:var(--nw-muted); }
+.nw-input, .nw-select { display:block; min-width:0; width:100%; min-height:45px; border:1px solid var(--nw-line-strong); background:var(--nw-bg-2); color:var(--nw-text); border-radius:var(--nw-radius-xs); padding:.7rem .85rem; font:500 .88rem var(--nw-font-body); }
+.nw-input::placeholder { color:var(--nw-muted); opacity:1; }
+.nw-input[aria-invalid="true"] { border-color:var(--nw-danger); }
+.nw-field-error { color:var(--nw-danger); font-size:.79rem; margin-top:.4rem; }

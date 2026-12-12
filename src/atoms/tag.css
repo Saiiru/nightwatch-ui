@@ -1,0 +1,5 @@
+.nw-tag { display:inline-flex; align-items:center; gap:.45rem; padding:.38rem .65rem; border-radius:var(--nw-radius-xs); border:1px solid var(--nw-line); color:var(--nw-muted); font:600 .67rem var(--nw-font-code); letter-spacing:.02em; }
+.nw-tag::before { content:''; width:6px; height:6px; flex-shrink:0; border-radius:50%; background:currentColor; }
+.nw-tag--signal { color:var(--nw-intel); border-color:color-mix(in srgb, var(--nw-intel) 45%, transparent); }
+.nw-tag--warning { color:var(--nw-warning); border-color:color-mix(in srgb, var(--nw-warning) 45%, transparent); }
+.nw-tag--danger { color:var(--nw-danger); border-color:color-mix(in srgb, var(--nw-danger) 45%, transparent); }

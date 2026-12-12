@@ -1,0 +1,9 @@
+.nw-button, .nw-icon-button { font: 700 .81rem var(--nw-font-display); letter-spacing: .04em; cursor:pointer; display:inline-flex; gap:.6rem; align-items:center; justify-content:center; min-height:44px; border-radius:var(--nw-radius-xs); padding:.72rem 1.05rem; border:1px solid var(--nw-line-strong); color:var(--nw-text); background:var(--nw-surface-2); text-decoration:none; transition: background var(--nw-duration-fast),color var(--nw-duration-fast),transform var(--nw-duration-fast) var(--nw-ease),border-color var(--nw-duration-fast); }
+.nw-button:hover:not(:disabled) { background:var(--nw-surface-3); transform:translateY(-2px); border-color:var(--nw-muted); }
+.nw-button:active:not(:disabled) { transform:translateY(0); }
+.nw-button--primary { background:var(--nw-accent); color:var(--nw-accent-text); border-color:var(--nw-accent); }
+.nw-button--primary:hover:not(:disabled) { background:var(--nw-accent); filter:brightness(1.09); }
+.nw-button--signal { background:var(--nw-intel); color:var(--nw-intel-text); border-color:var(--nw-intel); }
+.nw-button--signal:hover:not(:disabled) { background:var(--nw-intel); filter:brightness(1.06); }
+.nw-button--ghost { background:transparent; border-color:var(--nw-line); }
+.nw-button:disabled { opacity:.48; cursor:not-allowed; }

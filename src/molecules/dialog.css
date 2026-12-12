@@ -1,0 +1,4 @@
+.nw-dialog { width:min(500px, calc(100vw - 32px)); max-height:calc(100dvh - 32px); overflow:auto; color:var(--nw-text); background:var(--nw-surface); border:1px solid var(--nw-line-strong); border-radius:var(--nw-radius-md); padding:1.5rem; box-shadow:0 26px 72px rgba(0,0,0,.46); }
+.nw-dialog::backdrop { background:rgba(2,7,11,.8); backdrop-filter:blur(3px); }
+.nw-dialog h2 { margin:0 0 .65rem; font:700 1.45rem var(--nw-font-display); }
+.nw-dialog p { color:var(--nw-muted); line-height:1.6; }

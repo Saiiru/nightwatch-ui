@@ -1,0 +1,23 @@
+[data-nw-theme="day"] {
+  color-scheme: light;
+  --nw-bg: #e8eeed;
+  --nw-bg-2: #dde7e5;
+  --nw-surface: #f9fcfa;
+  --nw-surface-2: #e7efed;
+  --nw-surface-3: #d4e1df;
+  --nw-line: #8aaba7;
+  --nw-line-strong: #4c6d6c;
+  --nw-text: #102529;
+  --nw-muted: #37535a;
+  --nw-subtle: #47666d;
+  --nw-accent: #ab1e34;
+  --nw-accent-text: #ffffff;
+  --nw-intel: #176e52;
+  --nw-intel-text: #ffffff;
+  --nw-warning: #82501c;
+  --nw-danger: #ae223a;
+  --nw-grid: rgba(12,57,63,.09);
+  --nw-outline: #145d65;
+  --nw-focus-ring: 0 0 0 3px #f9fcfa, 0 0 0 5px var(--nw-outline);
+  --nw-shadow: 0 14px 36px rgba(6,37,36,.12);
+}

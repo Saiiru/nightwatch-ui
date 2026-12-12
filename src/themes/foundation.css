@@ -1,0 +1,21 @@
+:root {
+  --nw-radius-xs: 4px;
+  --nw-radius-sm: 9px;
+  --nw-radius-md: 14px;
+  --nw-radius-lg: 22px;
+  --nw-space-1: 4px;
+  --nw-space-2: 8px;
+  --nw-space-3: 12px;
+  --nw-space-4: 16px;
+  --nw-space-5: 24px;
+  --nw-space-6: 32px;
+  --nw-space-7: 48px;
+  --nw-space-8: 64px;
+  --nw-ease: cubic-bezier(.18,.86,.24,1);
+  --nw-duration-fast: 130ms;
+  --nw-duration: 230ms;
+  --nw-duration-slow: 570ms;
+  --nw-font-body: 'Manrope', system-ui, sans-serif;
+  --nw-font-display: 'Chakra Petch', 'Arial Narrow', sans-serif;
+  --nw-font-code: 'IBM Plex Mono', ui-monospace, monospace;
+}

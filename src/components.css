@@ -1,81 +1,18 @@
 @import url('./tokens.css');
-/* O CSS da biblioteca é isolado com o prefixo nw- para coexistir com um portfólio. */
-.nw-button, .nw-icon-button { font: 700 .81rem var(--nw-font-display); letter-spacing: .04em; cursor:pointer; display:inline-flex; gap:.6rem; align-items:center; justify-content:center; min-height:44px; border-radius:var(--nw-radius-xs); padding:.72rem 1.05rem; border:1px solid var(--nw-line-strong); color:var(--nw-text); background:var(--nw-surface-2); text-decoration:none; transition: background var(--nw-duration-fast),color var(--nw-duration-fast),transform var(--nw-duration-fast) var(--nw-ease),border-color var(--nw-duration-fast); }
-.nw-button:hover:not(:disabled) { background:var(--nw-surface-3); transform:translateY(-2px); border-color:var(--nw-muted); }
-.nw-button:active:not(:disabled) { transform:translateY(0); }
-.nw-button--primary { background:var(--nw-accent); color:var(--nw-accent-text); border-color:var(--nw-accent); }
-.nw-button--primary:hover:not(:disabled) { background:var(--nw-accent); filter:brightness(1.09); }
-.nw-button--signal { background:var(--nw-intel); color:var(--nw-intel-text); border-color:var(--nw-intel); }
-.nw-button--signal:hover:not(:disabled) { background:var(--nw-intel); filter:brightness(1.06); }
-.nw-button--ghost { background:transparent; border-color:var(--nw-line); }
-.nw-button:disabled { opacity:.48; cursor:not-allowed; }
-.nw-button:focus-visible, .nw-icon-button:focus-visible, .nw-tab:focus-visible, .nw-input:focus-visible, .nw-select:focus-visible, .nw-checkbox:focus-visible, .nw-accordion summary:focus-visible, .nw-toast button:focus-visible { outline:none; box-shadow:var(--nw-focus-ring); }
-.nw-icon-button { width:44px; padding:0; }
-.nw-button svg, .nw-icon-button svg { width:17px; height:17px; flex-shrink:0; }
-.nw-label { display:block; margin:0 0 .5rem; color:var(--nw-text); font:700 .75rem var(--nw-font-display); letter-spacing:.08em; }
-.nw-hint { display:block; margin:.45rem 0 0; font-size:.79rem; color:var(--nw-muted); }
-.nw-input, .nw-select { display:block; min-width:0; width:100%; min-height:45px; border:1px solid var(--nw-line-strong); background:var(--nw-bg-2); color:var(--nw-text); border-radius:var(--nw-radius-xs); padding:.7rem .85rem; font:500 .88rem var(--nw-font-body); }
-.nw-input::placeholder { color:var(--nw-muted); opacity:1; }
-.nw-input[aria-invalid="true"] { border-color:var(--nw-danger); }
-.nw-field-error { color:var(--nw-danger); font-size:.79rem; margin-top:.4rem; }
-.nw-panel { background:var(--nw-surface); border:1px solid var(--nw-line); border-radius:var(--nw-radius-md); box-shadow:var(--nw-shadow); }
-.nw-tag { display:inline-flex; align-items:center; gap:.45rem; padding:.38rem .65rem; border-radius:var(--nw-radius-xs); border:1px solid var(--nw-line); color:var(--nw-muted); font:600 .67rem var(--nw-font-code); letter-spacing:.02em; }
-.nw-tag::before { content:''; width:6px; height:6px; flex-shrink:0; border-radius:50%; background:currentColor; }
-.nw-tag--signal { color:var(--nw-intel); border-color:color-mix(in srgb, var(--nw-intel) 45%, transparent); }
-.nw-tag--warning { color:var(--nw-warning); border-color:color-mix(in srgb, var(--nw-warning) 45%, transparent); }
-.nw-tag--danger { color:var(--nw-danger); border-color:color-mix(in srgb, var(--nw-danger) 45%, transparent); }
-.nw-tabs { display:flex; gap:.3rem; flex-wrap:wrap; border-bottom:1px solid var(--nw-line); }
-.nw-tab { color:var(--nw-muted); cursor:pointer; background:transparent; border:0; border-bottom:2px solid transparent; min-height:44px; padding:.7rem .95rem; font:700 .75rem var(--nw-font-display); letter-spacing:.035em; }
-.nw-tab[aria-selected="true"] { color:var(--nw-text); border-color:var(--nw-accent); background:var(--nw-surface-2); }
-.nw-tabpanel { padding:1.2rem 0 .2rem; }
-.nw-accordion { border:1px solid var(--nw-line); border-radius:var(--nw-radius-sm); background:var(--nw-bg-2); }
-.nw-accordion summary { cursor:pointer; padding:1rem 1.15rem; font:700 .87rem var(--nw-font-display); }
-.nw-accordion > div { padding:0 1.15rem 1.15rem; color:var(--nw-muted); font-size:.86rem; }
-.nw-dialog { width:min(500px, calc(100vw - 32px)); max-height:calc(100dvh - 32px); overflow:auto; color:var(--nw-text); background:var(--nw-surface); border:1px solid var(--nw-line-strong); border-radius:var(--nw-radius-md); padding:1.5rem; box-shadow:0 26px 72px rgba(0,0,0,.46); }
-.nw-dialog::backdrop { background:rgba(2,7,11,.8); backdrop-filter:blur(3px); }
-.nw-dialog h2 { margin:0 0 .65rem; font:700 1.45rem var(--nw-font-display); }
-.nw-dialog p { color:var(--nw-muted); line-height:1.6; }
-.nw-toast-region { position:fixed; right:1rem; bottom:1rem; z-index:100; width:min(370px, calc(100vw - 2rem)); pointer-events:none; display:grid; gap:.7rem; }
-.nw-toast { display:flex; align-items:flex-start; gap:1rem; justify-content:space-between; pointer-events:auto; border-radius:var(--nw-radius-sm); border:1px solid var(--nw-line-strong); background:var(--nw-surface-2); color:var(--nw-text); box-shadow:var(--nw-shadow); padding:1rem; font:600 .82rem var(--nw-font-body); }
-.nw-toast button { flex:none; color:var(--nw-text); background:transparent; cursor:pointer; border:1px solid var(--nw-line); border-radius:var(--nw-radius-xs); min-width:32px; min-height:32px; }
-.nw-code { color:var(--nw-intel); font:500 .82rem/1.65 var(--nw-font-code); background:var(--nw-bg); border:1px solid var(--nw-line); border-radius:var(--nw-radius-sm); padding:1rem; overflow:auto; }
-.nw-sr-only { position:absolute !important; width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important; }
-.nw-progress { appearance:none; width:100%; height:7px; border:0; border-radius:999px; overflow:hidden; background:var(--nw-surface-3); }
-.nw-progress::-webkit-progress-bar { background:var(--nw-surface-3); }
-.nw-progress::-webkit-progress-value { background:var(--nw-intel); }
-.nw-progress::-moz-progress-bar { background:var(--nw-intel); }
-.nw-checkbox { accent-color:var(--nw-intel); width:18px; height:18px; }
-@media (prefers-reduced-motion: reduce) { .nw-button,.nw-icon-button { transition:none; } .nw-button:hover { transform:none; } }
-
-/* Command palette — accessible native dialog with explicit, safe actions. */
-.nw-command-dialog { width:min(640px,calc(100vw - 24px)); padding:clamp(18px,4vw,30px); }
-.nw-command-head {display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px;}
-.nw-command-head p {margin:0;font-size:.78rem;}
-.nw-command-close {width:44px;height:44px;flex:none;background:var(--nw-bg-2);color:var(--nw-text);border:1px solid var(--nw-line-strong);font-size:1.4rem;cursor:pointer;}
-.nw-command-close:focus-visible {outline:2px solid var(--nw-outline);outline-offset:3px;}
-.nw-command-result-head {display:flex;justify-content:space-between;gap:15px;color:var(--nw-muted);font:600 .65rem var(--nw-font-code);margin:24px 0 9px;}
-.nw-command-results {display:grid;gap:7px;max-height:min(50vh,390px);overflow:auto;}
-.nw-command-result {display:flex;flex-direction:column;gap:5px;text-align:left;min-height:58px;background:var(--nw-bg-2);color:var(--nw-text);border:1px solid var(--nw-line);padding:12px 15px;cursor:pointer;border-radius:var(--nw-radius-xs);}
-.nw-command-result:hover,.nw-command-result:focus-visible {border-color:var(--nw-intel);background:var(--nw-surface-2);}
-.nw-command-result:focus-visible {outline:2px solid var(--nw-outline);outline-offset:2px;}
-.nw-command-result strong {font:700 .91rem var(--nw-font-display);}
-.nw-command-result span {color:var(--nw-muted);font:500 .76rem var(--nw-font-body);}
-.nw-command-empty {padding:20px;color:var(--nw-muted);}
-
-/* DataShards — cards scale without requiring portfolio-specific dependencies. */
-.nw-shard-filters {display:flex;flex-wrap:wrap;gap:7px;}
-.nw-shard-filters button {min-height:44px;padding:9px 16px;border:1px solid var(--nw-line);background:var(--nw-bg-2);color:var(--nw-muted);cursor:pointer;border-radius:var(--nw-radius-xs);font:700 .68rem var(--nw-font-display);letter-spacing:.06em;}
-.nw-shard-filters button[aria-pressed="true"] {background:var(--nw-accent);border-color:var(--nw-accent);color:var(--nw-accent-text);}
-.nw-shard-filters button:focus-visible {outline:2px solid var(--nw-outline);outline-offset:3px;}
-.nw-shard-results {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0;}
-.nw-shard {border:1px solid var(--nw-line);border-radius:var(--nw-radius-xs);padding:23px;min-width:0;background:var(--nw-surface);transition:border-color var(--nw-duration),transform var(--nw-duration) var(--nw-ease);}
-.nw-shard:hover {border-color:var(--nw-line-strong);transform:translateY(-2px);}
-.nw-shard-top {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px;}
-.nw-shard-id {font:600 .64rem var(--nw-font-code);color:var(--nw-intel);}
-.nw-shard h3 {font:700 clamp(1.2rem,2vw,1.5rem) var(--nw-font-display);margin:0 0 9px;}
-.nw-shard p {font-size:.82rem;line-height:1.7;color:var(--nw-muted);max-width:65ch;}
-.nw-shard-tags {display:flex;flex-wrap:wrap;gap:6px;}
-.nw-shard-tags span {font:600 .62rem var(--nw-font-code);color:var(--nw-text);border:1px solid var(--nw-line);padding:6px 9px;}
-.nw-shards-empty {grid-column:1/-1;border:1px dashed var(--nw-line-strong);padding:28px;color:var(--nw-muted);}
-@media(max-width:680px){.nw-shard-results{grid-template-columns:1fr;}}
-@media(prefers-reduced-motion:reduce){.nw-shard {transition:none;}.nw-shard:hover {transform:none;}}
+@import url('./atoms/button.css');
+@import url('./atoms/focus.css');
+@import url('./atoms/button-details.css');
+@import url('./atoms/field.css');
+@import url('./atoms/panel.css');
+@import url('./atoms/tag.css');
+@import url('./molecules/tabs.css');
+@import url('./molecules/accordion.css');
+@import url('./molecules/dialog.css');
+@import url('./molecules/toast.css');
+@import url('./atoms/code.css');
+@import url('./atoms/utilities.css');
+@import url('./atoms/progress.css');
+@import url('./atoms/checkbox.css');
+@import url('./atoms/button-motion.css');
+@import url('./molecules/command-palette.css');
+@import url('./molecules/datashards.css');
